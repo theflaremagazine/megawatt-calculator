@@ -1,0 +1,2 @@
+# megawatt-calculator
+Megawatt Calculator
