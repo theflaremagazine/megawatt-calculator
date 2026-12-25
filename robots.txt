@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://theflaremagazine.github.io/megawatt-calculator/sitemap.xml
